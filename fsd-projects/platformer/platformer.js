@@ -31,20 +31,30 @@ $(function () {
 
 
     // TODO 2 - Create Platforms
-
-
-
+createPlatform(100, 625, 200, 20, "crimson");
+createPlatform(350, 500, 150, 20, "crimson");
+createPlatform(550, 425, 150, 20, "crimson");
+createPlatform(750, 300, 300, 20, "black");
+createPlatform(1050, 200, 100, 20, "grey");
+createBadPlatform(700, 400, 150, 20, "#202737")
+createPlatform(1100, 650, 100, 20, "green")
+createFakePlatform(1200, 550, 100, 20, "lime")
+createFakePlatform(1300, 450, 100, 20, "green")
+createFakePlatform(1100, 350, 100, 20, "blue")
 
     // TODO 3 - Create Collectables
+createCollectable("database", 420, 450, 0.5, 0.7);
+createCollectable("database", 850, 250, 0);
+createCollectable("database", 1100, 150, 0.5, 0.2);
+createCollectable("database", 1100, 550, 0.5, 0)
 
-
-
-    
     // TODO 4 - Create Cannons
+createCannon("left", 275, 3000);
+createCannon("right", 300, 4000);
+createCannon("top", 600, 2000);
+createCannon("bottom", 900, 1500,)
 
 
-    
-    
     //////////////////////////////////
     // ONLY CHANGE ABOVE THIS POINT //
     //////////////////////////////////
