@@ -8,7 +8,7 @@
       .box {
         width: 70px;
         height: 70px;
-        background-color: teal;
+        background-color: rgb(90, 1, 1);
         font-size: 300%;
         text-align: center;
         user-select: none;
@@ -70,8 +70,8 @@
 
         // TODO 2 - Variable declarations
 var positionX = 0;
-var points = 0
-
+var points = 0;
+var speed = 10;
 
 
         /**
@@ -80,10 +80,14 @@ var points = 0
          * If the box drifts off the screen, turn it around!
          */
         function update() {
+           positionX = positionX + speed;
+           if (positionX > boardWidth) {
+            speed *= -1;
+          }
+          if (positionX < 0) {
+            speed *= -1;
+          }
           moveBoxTo(positionX);
-          
-          positionX = positionX + 10;
-          positionX += 10;
         }
 
         /**
@@ -94,9 +98,10 @@ var points = 0
          * - move the box to the left side of the screen.
          */
         function handleBoxClick() {
-positionX = 0;
-changeBoxText(0)
-
+          positionX = 0;
+          points++;
+          changeBoxText(points);
+          speed = 3 * points + 10;
 
         }
 
